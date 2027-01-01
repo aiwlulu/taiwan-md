@@ -23,16 +23,16 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Food/鼎泰豐.md'
-sourceCommitSha: 'e68fab6574'
-sourceContentHash: 'sha256:e692ad81cea4d58d'
-sourceBodyHash: 'sha256:81c01c6a0ffbfbea'
-translatedAt: '2027-01-01T01:56:13+08:00'
+sourceCommitSha: '9f78d14a7'
+sourceContentHash: 'sha256:2c357a1b1c9749fe'
+sourceBodyHash: 'sha256:83c395b425d14363'
+translatedAt: '2027-01-02T13:48:16+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Tóm tắt trong 30 giây:** Năm 1958, Dương Bỉnh Di (Yang Bing-yi) thành lập cửa hàng dầu ăn Din Tai Fung tại Đài Bắc. Khoảng năm 1972, do sự ra đời của dầu ăn đóng chai khiến việc kinh doanh dầu ăn sụt giảm, cửa hàng bắt đầu bán tiểu lung bao, vô tình mở ra một huyền thoại. Thế hệ thứ hai là Dương Kỷ Hoa (Yang Ji-hua) đã kết hợp tiêu chuẩn hóa cấp độ công nghiệp "18 nếp gấp 21 gram" với triết lý phục vụ "lấy con người làm gốc". Điều này không chỉ giúp chi nhánh Din Tai Fung tại Hồng Kông giành được một sao Michelin, mà còn giúp thương hiệu mở rộng hơn 175 chi nhánh tại 15 quốc gia, trở thành danh thiếp ẩm thực của Đài Loan trên toàn thế giới. Văn hóa doanh nghiệp độc đáo với phong cách "lãnh đạo phi điển hình" và "quản trị giọng nói" đã giúp Din Tai Fung tạo nên dấu ấn riêng biệt trong ngành ăn uống, dù phải đối mặt với những thách thức toàn cầu hóa nhưng vẫn kiên định giữ vững giá trị cốt lõi của thương hiệu.
 
-Năm 1958, ông Dương Bỉnh Di (Yang Bing-yi), một người đến từ Sơn Tây, đã mở một cửa hàng mang tên "Cửa hàng dầu ăn Din Tai Fung" tại phố Vĩnh Khang, thành phố Đài Bắc, chuyên bán dầu lạc [^1]. Đến khoảng năm 1972, khi dầu ăn đóng chai ra đời, thói quen mua dầu của người dân thay đổi khiến việc kinh doanh ngày càng sa sút. Vợ chồng ông Dương đã tiếp nhận lời khuyên từ ông Đường, chủ tiệm "Phục Hưng Viên", để chuyển đổi mô hình cửa hàng thành một nửa bán dầu và một nửa bán tiểu lung bao. Sau đó, họ đã đóng cửa mảng kinh doanh dầu để tập trung hoàn toàn vào tiểu lung bao và các món mì [^2][^19]. Sự thay đổi tưởng chừng như bị động này lại vô tình viết nên một trang sử huyền thoại cho ngành ẩm thực Đài Loan.
+Năm 1958, ông Dương Bỉnh Di (Yang Bing-yi), một người đến từ Sơn Tây, đã thuê mặt bằng để mở cửa hàng mang tên "Cửa hàng dầu ăn Din Tai Fung" tại phố Lâm Nghi, thành phố Đài Bắc, chuyên bán dầu lạc [^1][^20]. Sau đó, hai vợ chồng mua một cửa tiệm trên đường Tín Nghĩa và chuyển cửa hàng dầu ăn đến đó, nơi hiện là cửa hàng chính của Din Tai Fung trên đường Tín Nghĩa[^19]. Đến khoảng năm 1972, khi dầu ăn đóng chai ra đời, thói quen mua dầu của người dân thay đổi khiến việc kinh doanh ngày càng sa sút. Vợ chồng ông Dương đã tiếp nhận lời khuyên từ ông Đường, chủ tiệm "Phục Hưng Viên", để chuyển đổi mô hình cửa hàng thành một nửa bán dầu và một nửa bán tiểu lung bao. Sau đó, họ đã đóng cửa mảng kinh doanh dầu để tập trung hoàn toàn vào tiểu lung bao và các món mì [^2][^19]. Sự thay đổi tưởng chừng như bị động này lại vô tình viết nên một trang sử huyền thoại cho ngành ẩm thực Đài Loan.
 
 ### Từ cửa hàng dầu ăn đến vương quốc tiểu lung bao: Sự kế thừa và đổi mới chính xác
 
@@ -56,9 +56,9 @@ Tuy nhiên, việc kinh doanh toàn cầu cũng mang lại không ít thách th�
 
 ### Lời kết: Câu chuyện Đài Loan từ một chiếc tiểu lung bao
 
-Từ một cửa hàng dầu ăn ở phố Vĩnh Khang đến các chi nhánh trải dài khắp thế giới và ngôi sao Michelin tại Hồng Kông, câu chuyện của Din Tai Fung không chỉ là một huyền thoại kinh doanh thành công, mà còn là tinh thần Đài Loan được gửi gắm trong mỗi chiếc tiểu lung bao. Nó là sự kết hợp giữa sự kiên trì với kỹ nghệ truyền thống, sự chính xác trong quản lý hiện đại và sự quan tâm ấm áp đến con người. Dù gặp phải những thách thức trong quá trình mở rộng, Din Tai Fung vẫn dùng triết lý kinh doanh độc đáo của mình để kể cho thế giới nghe một câu chuyện Đài Loan về chất lượng, dịch vụ và sự kế thừa.
+Từ một cửa hàng dầu ăn ở phố Lâm Nghi đến các chi nhánh trải dài khắp thế giới và ngôi sao Michelin tại Hồng Kông, câu chuyện của Din Tai Fung không chỉ là một huyền thoại kinh doanh thành công, mà còn là tinh thần Đài Loan được gửi gắm trong mỗi chiếc tiểu lung bao. Nó là sự kết hợp giữa sự kiên trì với kỹ nghệ truyền thống, sự chính xác trong quản lý hiện đại và sự quan tâm ấm áp đến con người. Dù gặp phải những thách thức trong quá trình mở rộng, Din Tai Fung vẫn dùng triết lý kinh doanh độc đáo của mình để kể cho thế giới nghe một câu chuyện Đài Loan về chất lượng, dịch vụ và sự kế thừa.
 
-### Tài liệu tham khảo
+## Tài liệu tham khảo
 
 [^1]: [Threads - Chủ sở hữu Din Tai Fung (Chủ tịch đương nhiệm) là Dương Kỷ Hoa.](https://www.threads.com/@luleon.12/post/DZ4TFGPE1HJ/2026-%E9%BC%8E%E6%B3%B0%E8%B1%90%E7%9A%84%E8%80%81%E9%97%8B%E7%92%B0%E7%8F%BE%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%B7%E6%98%AF-%E6%A5%8A%E7%B4%80%E8%8F%AF%E5%A6%82%E6%9E%9C%E5%BE%9E%E5%93%81%E7%89%8C%E7%9A%84%E7%99%BC%E5%B1%95%E6%AD%B7%E5%8F%B2%E4%BE%86%E7%9C%8B%E6%9C%89%E5%85%A9%E4%BD%8D%E9%9D%88%E9%AD%82%E4%BA%BA%E7%89%A9%E5%89%B5%E8%BE%A6%E4%BA%BA%E7%88%B6%E8%A6%AA%E6%A5%8A%E7%A7%89%E5%BD%9D%E8%88%87%E5%A6%BB%E5%AD%90%E8%B3%B4%E7%9B%86%E5%A6%B9%E6%96%BC-1958-%E5%B9%B4%E5%89%B5%E7%AB%8B%E9%BC%8E%E6%B3%B0%E8%B1%90%E6%B2%B9%E8%A1%8C%E5%BE%8C%E4%BE%86%E5%9B%A0%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%8D%B1%E6%A9%9F%E6%96%BC-1) — Xem thêm thông tin bổ sung trong nội dung liên kết gốc.
 
@@ -97,3 +97,5 @@ Từ một cửa hàng dầu ăn ở phố Vĩnh Khang đến các chi nhánh tr
 [^18]: [Threads - Việc ông ấy đến tận cửa hàng kiểm tra và phục vụ khách cho đến tận bây giờ là điều rất đáng khâm phục](https://www.threads.com/@marktosay/post/DYSTKejAQgN/%E6%A5%8A%E8%80%81%E9%97%8B%E7%9A%84%E7%B6%93%E7%87%9F%E5%93%B2%E5%AD%B8%E7%A2%BA%E5%AF%A6%E6%9C%89%E5%BE%88%E5%A4%9A%E5%80%BC%E5%BE%97%E5%AD%B8%E7%BF%92%E7%9A%84%E5%9C%B0%E6%96%B9%E4%BB%96%E5%88%B0%E7%8F%BE%E5%9C%A8%E9%82%84%E6%9C%83%E8%A6%AA%E8%87%AA%E5%88%B0%E9%96%80%E5%B8%82%E5%B7%A1%E5%BA%97%E6%9C%8D%E5%8B%99%E5%AE%A2%E4%BA%BA%E9%80%99%E9%BB%9E%E4%B9%9F%E5%BE%88%E4%BB%A4%E4%BA%BA%E6%AC%BD%E4%BD%A9/) — Xem thêm thông tin bổ sung trong nội dung liên kết gốc.
 
 [^19]: [Trang web chính thức của Din Tai Fung: Về Din Tai Fung](https://www.dintaifung.com.tw/about.php) — Lịch sử thương hiệu và các sự kiện lớn, ghi lại quá trình chuyển đổi vào khoảng năm 1972 và việc chi nhánh Hồng Kông đạt sao Michelin.
+
+[^20]: [Cơ sở tri thức số Khách Gia Đài Bắc – Lại Bồn Muội](https://www.hkdb.org.tw/theme/theme11/Biography1754037725594/) — Tiểu sử ghi lại việc thuê cửa tiệm đầu tiên và chuyển đến đường Tín Nghĩa.

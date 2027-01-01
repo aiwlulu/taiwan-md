@@ -23,16 +23,16 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Food/鼎泰豐.md'
-sourceCommitSha: 'e68fab6574'
-sourceContentHash: 'sha256:e692ad81cea4d58d'
-sourceBodyHash: 'sha256:81c01c6a0ffbfbea'
-translatedAt: '2027-01-01T01:56:07+08:00'
+sourceCommitSha: '9f78d14a7'
+sourceContentHash: 'sha256:2c357a1b1c9749fe'
+sourceBodyHash: 'sha256:83c395b425d14363'
+translatedAt: '2027-01-02T13:48:16+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Résumé en 30 secondes :** En 1958, Yang Bing-yi fonde l'entreprise d'huile Din Tai Fung à Taipei. Vers 1972, face au déclin de son activité dû à l'apparition des huiles de cuisson en bouteille, il commence à vendre des _xiaolongbao_ (petits pains vapeur), lançant ainsi une légende inattendue. La deuxième génération, dirigée par Yang Ji-hua, a combiné une standardisation de niveau industriel (« 18 plis et 21 grammes ») avec une philosophie de service centrée sur l'humain. Cela a non seulement permis à la succursale de Hong Kong d'obtenir une étoile Michelin, mais a aussi permis l'ouverture de plus de 175 restaurants dans 15 pays, faisant de la marque une ambassadrice de la gastronomie taïwanaise. Sa culture d'entreprise unique, basée sur un « leadership atypique » et une « gestion de la voix », lui permet de se distinguer dans le secteur de la restauration tout en préservant ses valeurs fondamentales face aux défis de la mondialisation.
 
-En 1958, M. Yang Bing-yi, originaire du Shanxi, ouvre à Taipei, dans la rue Yongkang, un commerce nommé « Din Tai Fung Oil Shop », principalement dédié à la vente d'huile d'arachide [^1]. Vers 1972, avec l'arrivée des huiles de cuisson conditionnées, les habitudes de consommation changent et l'activité décline. Sur les conseils de M. Tang, propriétaire du restaurant « Fuxing Yuan », le couple Yang transforme la boutique pour vendre moitié huile et moitié _xiaolongbao_. Par la suite, ils abandonnent totalement la vente d'huile pour se consacrer exclusivement aux _xiaolongbao_ et aux produits à base de pâte [^2][^19]. Ce changement, qui semblait être une réaction subie, a paradoxalement écrit l'une des pages les plus légendaires de l'industrie de la restauration taïwanaise.
+En 1958, M. Yang Bing-yi, originaire du Shanxi, ouvre à Taipei, dans la rue Linyi, dans un local loué, un commerce nommé « Din Tai Fung Oil Shop », principalement dédié à la vente d'huile d'arachide [^1][^20]. Le couple a ensuite acheté un local sur la route Xinyi et y a transféré le commerce d’huile, sur le site actuel de la succursale historique de Din Tai Fung[^19]. Vers 1972, avec l'arrivée des huiles de cuisson conditionnées, les habitudes de consommation changent et l'activité décline. Sur les conseils de M. Tang, propriétaire du restaurant « Fuxing Yuan », le couple Yang transforme la boutique pour vendre moitié huile et moitié _xiaolongbao_. Par la suite, ils abandonnent totalement la vente d'huile pour se consacrer exclusivement aux _xiaolongbao_ et aux produits à base de pâte [^2][^19]. Ce changement, qui semblait être une réaction subie, a paradoxalement écrit l'une des pages les plus légendaires de l'industrie de la restauration taïwanaise.
 
 ### Du commerce d'huile au royaume du xiaolongbao : précision entre héritage et innovation
 
@@ -56,9 +56,9 @@ Cependant, la gestion mondiale apporte aussi son lot de défis. En août 2024, D
 
 ### Conclusion : l'histoire taïwanaise d'un petit xiaolongbao
 
-De la boutique d'huile de la rue Yongkang aux succursales internationales et à l'étoile Michelin de Hong Kong, l'histoire de Din Tai Fung est bien plus qu'une légende commerciale réussie ; elle incarne l'esprit de Taïwan porté par un _xiaolongbao_. Elle fusionne la persévérance du savoir-faire traditionnel, la précision de la gestion moderne et une attention chaleureuse à l'humanité. Malgré les défis rencontrés lors de son expansion, Din Tai Fung continue, grâce à sa philosophie unique, de raconter au monde une histoire taïwanaise de qualité, de service et de transmission.
+De la boutique d'huile de la rue Linyi aux succursales internationales et à l'étoile Michelin de Hong Kong, l'histoire de Din Tai Fung est bien plus qu'une légende commerciale réussie ; elle incarne l'esprit de Taïwan porté par un _xiaolongbao_. Elle fusionne la persévérance du savoir-faire traditionnel, la précision de la gestion moderne et une attention chaleureuse à l'humanité. Malgré les défis rencontrés lors de son expansion, Din Tai Fung continue, grâce à sa philosophie unique, de raconter au monde une histoire taïwanaise de qualité, de service et de transmission.
 
-### Références
+## Références
 
 [^1]: [Threads - Le patron de Din Tai Fung (actuel président) est Yang Ji-hua.](https://www.threads.com/@luleon.12/post/DZ4TFGPE1HJ/2026-%E9%BC%8E%E6%B3%B0%E8%B1%90%E7%9A%84%E8%80%81%E9%97%8B%E7%92%B0%E7%8F%BE%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%B7%E6%98%AF-%E6%A5%8A%E7%B4%80%E8%8F%AF%E5%A6%82%E6%9E%9C%E5%BE%9E%E5%93%81%E7%89%8C%E7%9A%84%E7%99%BC%E5%B1%95%E6%AD%B7%E5%8F%B2%E4%BE%86%E7%9C%8B%E6%9C%89%E5%85%A9%E4%BD%8D%E9%9D%88%E9%AD%82%E4%BA%BA%E7%89%A9%E5%89%B5%E8%BE%A6%E4%BA%BA%E7%88%B6%E8%A6%AA%E6%A5%8A%E7%A7%89%E5%BD%9D%E8%88%87%E5%A6%BB%E5%AD%90%E8%B3%B4%E7%9B%86%E5%A6%B9%E6%96%BC-1958-%E5%B9%B4%E5%89%B5%E7%AB%8B%E9%BC%8E%E6%B3%B0%E8%B1%90%E6%B2%B9%E8%A1%8C%E5%BE%8C%E4%BE%86%E5%9B%A0%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%8D%B1%E6%A9%9F%E6%96%BC-1) — Voir les informations complémentaires dans le lien original.
 
@@ -97,3 +97,5 @@ De la boutique d'huile de la rue Yongkang aux succursales internationales et à 
 [^18]: [Threads - Le fait qu'il continue de visiter personnellement les magasins et de servir les clients est très admirable](https://www.threads.com/@marktosay/post/DYSTKejAQgN/%E6%A5%8A%E8%80%81%E9%97%8B%E7%9A%84%E7%B6%93%E7%87%9F%E5%93%B2%E5%AD%B8%E7%A2%BA%E5%AF%A6%E6%9C%89%E5%BE%88%E5%A4%9A%E5%80%BC%E5%BE%97%E5%AD%B8%E7%BF%92%E7%9A%84%E5%9C%B0%E6%96%B9%E4%BB%96%E5%88%B0%E7%8F%BE%E5%9C%A8%E9%82%84%E6%9C%83%E8%A6%AA%E8%87%AA%E5%88%B0%E9%96%80%E5%B8%82%E5%B7%A1%E5%BA%97%E6%9C%8D%E5%8B%99%E5%AE%A2%E4%BA%BA%E9%80%99%E9%BB%9E%E4%B9%9F%E5%BE%88%E4%BB%A4%E4%BA%BA%E6%AC%BD%E4%BD%A9/) — Voir les informations complémentaires dans le lien original.
 
 [^19]: [Site officiel de Din Tai Fung : À propos de Din Tai Fung](https://www.dintaifung.com.tw/about.php) — Historique de la marque et jalons, mentionnant la transformation vers 1972 et l'étoile Michelin à Hong Kong.
+
+[^20]: [Base de connaissances numérique hakka de Taipei – Lai Pen-mei](https://www.hkdb.org.tw/theme/theme11/Biography1754037725594/) — La biographie retrace la location du premier local et le déménagement sur la route Xinyi.

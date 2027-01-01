@@ -23,16 +23,16 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Food/鼎泰豐.md'
-sourceCommitSha: 'e68fab6574'
-sourceContentHash: 'sha256:e692ad81cea4d58d'
-sourceBodyHash: 'sha256:81c01c6a0ffbfbea'
-translatedAt: '2027-01-01T01:55:45+08:00'
+sourceCommitSha: '9f78d14a7'
+sourceContentHash: 'sha256:2c357a1b1c9749fe'
+sourceBodyHash: 'sha256:83c395b425d14363'
+translatedAt: '2027-01-02T13:48:16+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **30-Second Overview:** In 1958, Yang Bing-yi founded the Din Tai Fung oil shop in Taipei. Around 1972, due to the emergence of bottled salad oil and a decline in the oil business, they began selling _xiaolongbao_ (soup dumplings), unexpectedly launching a legend. Second-generation leader Yang Chi-hua combined industrial-grade standardization—the "18 folds, 21 grams" rule—with a "people-oriented" service philosophy. This not only led Din Tai Fung's Hong Kong branch to earn a Michelin star but also expanded the brand to over 175 locations across 15 countries, making it an international calling card for Taiwanese cuisine. Its unique "atypical leadership" and "voice management" corporate culture set it apart in the catering industry, allowing it to uphold its core brand values despite the challenges of globalization.
 
-In 1958, Mr. Yang Bing-yi (楊秉彝), originally from Shanxi, opened a shop named "Din Tai Fung Oil Shop" on Yongkang Street in Taipei, primarily selling peanut oil [^1]. By around 1972, with the introduction of bottled salad oil, consumer habits changed and the oil business began to decline. Following the suggestion of Mr. Tang, owner of the "Fuxing Yuan" restaurant, the Yang family converted the storefront to sell half oil and half _xiaolongbao_. Eventually, they closed the oil business to focus entirely on _xiaolongbao_ and dough products [^2][^19]. This seemingly passive transition unexpectedly wrote a legendary chapter in Taiwan's catering history.
+In 1958, Mr. Yang Bing-yi (楊秉彝), originally from Shanxi, opened "Din Tai Fung Oil Shop" in rented premises on Linyi Street in Taipei, primarily selling peanut oil [^1][^20]. The couple later bought a storefront on Xinyi Road and moved the oil shop there, where the Xinyi flagship stands today[^19]. By around 1972, with the introduction of bottled salad oil, consumer habits changed and the oil business began to decline. Following the suggestion of Mr. Tang, owner of the "Fuxing Yuan" restaurant, the Yang family converted the storefront to sell half oil and half _xiaolongbao_. Eventually, they closed the oil business to focus entirely on _xiaolongbao_ and dough products [^2][^19]. This seemingly passive transition unexpectedly wrote a legendary chapter in Taiwan's catering history.
 
 ### From an Oil Shop to a Xiao Long Bao Kingdom: Precise Inheritance and Innovation
 
@@ -56,9 +56,9 @@ However, global operations also bring challenges. In August 2024, Din Tai Fung a
 
 ### Conclusion: A Taiwanese Story in a Single Xiao Long Bao
 
-From an oil shop on Yongkang Street to branches spanning the globe and a Michelin star in Hong Kong, the story of Din Tai Fung is more than just a successful business legend; it is the Taiwanese spirit carried within a single _xiaolongbao_. It blends the persistence of traditional craftsmanship, the precision of modern management, and warm human care. Despite facing challenges during its expansion, Din Tai Fung continues to tell a Taiwanese story of quality, service, and heritage to the world through its unique management philosophy.
+From an oil shop on Linyi Street to branches spanning the globe and a Michelin star in Hong Kong, the story of Din Tai Fung is more than just a successful business legend; it is the Taiwanese spirit carried within a single _xiaolongbao_. It blends the persistence of traditional craftsmanship, the precision of modern management, and warm human care. Despite facing challenges during its expansion, Din Tai Fung continues to tell a Taiwanese story of quality, service, and heritage to the world through its unique management philosophy.
 
-### References
+## References
 
 [^1]: [Threads - 2026 The owner of Din Tai Fung (current Chairman) is Yang Chi-hua.](https://www.threads.com/@luleon.12/post/DZ4TFGPE1HJ/2026-%E9%BC%8E%E6%B3%B0%E8%B1%90%E7%9A%84%E8%80%81%E9%97%8B%E7%92%B0%E7%8F%BE%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%B7%E6%98%AF-%E6%A5%8A%E7%B4%80%E8%8F%AF%E5%A6%82%E6%9E%9C%E5%BE%9E%E5%93%81%E7%89%8C%E7%9A%84%E7%99%BC%E5%B1%95%E6%AD%B7%E5%8F%B2%E4%BE%86%E7%9C%8B%E6%9C%89%E5%85%A9%E4%BD%8D%E9%9D%88%E9%AD%82%E4%BA%BA%E7%89%A9%E5%89%B5%E8%BE%A6%E4%BA%BA%E7%88%B6%E8%A6%AA%E6%A5%8A%E7%A7%89%E5%BD%9D%E8%88%87%E5%A6%BB%E5%AD%90%E8%B3%B4%E7%9B%86%E5%A6%B9%E6%96%BC-1958-%E5%B9%B4%E5%89%B5%E7%AB%8B%E9%BC%8E%E6%B3%B0%E8%B1%90%E6%B2%B9%E8%A1%8C%E5%BE%8C%E4%BE%86%E5%9B%A0%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%8D%B1%E6%A9%9F%E6%96%BC-1) — See original link for supplementary details.
 
@@ -97,3 +97,5 @@ From an oil shop on Yongkang Street to branches spanning the globe and a Micheli
 [^18]: [Threads - It is also admirable that he still personally visits stores and serves customers even now](https://www.threads.com/@marktosay/post/DYSTKejAQgN/%E6%A5%8A%E8%80%81%E9%97%8B%E7%9A%84%E7%B6%93%E7%87%9F%E5%93%B2%E5%AD%B8%E7%A2%BA%E5%AF%A6%E6%9C%89%E5%BE%88%E5%A4%9A%E5%80%BC%E5%BE%97%E5%AD%B8%E7%BF%92%E7%9A%84%E5%9C%B0%E6%96%B9%E4%BB%96%E5%88%B0%E7%8F%BE%E5%9C%A8%E9%82%84%E6%9C%83%E8%A6%AA%E8%87%AA%E5%88%B0%E9%96%80%E5%B8%82%E5%B7%A1%E5%BA%97%E6%9C%8D%E5%8B%99%E5%AE%A2%E4%BA%BA%E9%80%99%E9%BB%9E%E4%B9%9F%E5%BE%88%E4%BB%A4%E4%BA%BA%E6%AC%BD%E4%BD%A9/) — See original link for supplementary details.
 
 [^19]: [Din Tai Fung Official Website: About Din Tai Fung](https://www.dintaifung.com.tw/about.php) — Brand history and milestones, recording the transformation around 1972 and the Hong Kong branch receiving a Michelin star.
+
+[^20]: [Taipei Hakka Digital Knowledge Base – Lai Pen-mei](https://www.hkdb.org.tw/theme/theme11/Biography1754037725594/) — The biography describes the first rented oil shop and its later move to Xinyi Road.

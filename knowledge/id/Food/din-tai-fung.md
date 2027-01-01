@@ -23,16 +23,16 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Food/鼎泰豐.md'
-sourceCommitSha: 'e68fab6574'
-sourceContentHash: 'sha256:e692ad81cea4d58d'
-sourceBodyHash: 'sha256:81c01c6a0ffbfbea'
-translatedAt: '2027-01-01T01:56:18+08:00'
+sourceCommitSha: '9f78d14a7'
+sourceContentHash: 'sha256:2c357a1b1c9749fe'
+sourceBodyHash: 'sha256:83c395b425d14363'
+translatedAt: '2027-01-02T13:48:16+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Ringkasan 30 Detik:** Pada tahun 1958, Yang Bing-yi mendirikan toko minyak Din Tai Fung di Taipei. Sekitar tahun 1972, karena munculnya minyak goreng kemasan yang menyebabkan bisnis minyak menurun, mereka mulai menjual xiao long bao, yang secara tak terduga memulai sebuah legenda. Generasi kedua, Yang Chi-hua, menggabungkan standarisasi tingkat industri "18 lipatan 21 gram" dengan filosofi layanan "berpusat pada manusia". Hal ini tidak hanya membawa cabang Din Tai Fung di Hong Kong meraih bintang Michelin, tetapi juga membuka lebih dari 175 cabang di 15 negara, menjadikannya ikon kuliner internasional Taiwan. Budaya perusahaan yang unik melalui "kepemimpinan atipikal" dan "manajemen suara" membuatnya menonjol dalam industri restoran, tetap teguh pada nilai inti merek meskipun menghadapi tantangan globalisasi.
 
-Pada tahun 1958, Tuan Yang Bing-yi (楊秉彝) yang berasal dari Shanxi membuka sebuah toko bernama "Toko Minyak Din Tai Fung" di Jalan Yongkang, Kota Taipei, yang utamanya menjual minyak kacang [^1]. Menjelang tahun 1972, seiring munculnya minyak goreng kemasan, kebiasaan masyarakat dalam membeli minyak berubah dan bisnis toko minyak semakin menurun. Pasangan Yang Bing-yi menerima saran dari Pemilik Tang dari "Fuxing Yuan" untuk mengubah toko menjadi setengah menjual minyak dan setengah menjual xiao long bao. Belakah mereka akhirnya menutup bisnis minyak dan fokus mengelola xiao long bao serta makanan berbahan dasar tepung[^2][^19]. Perubahan yang tampak pasif ini secara tak terduga menuliskan lembaran legenda dalam industri kuliner Taiwan.
+Pada tahun 1958, Tuan Yang Bing-yi (楊秉彝) yang berasal dari Shanxi membuka "Toko Minyak Din Tai Fung" di tempat sewaan di Jalan Linyi, Kota Taipei, yang utamanya menjual minyak kacang [^1][^20]. Pasangan itu kemudian membeli sebuah ruko di Jalan Xinyi dan memindahkan toko minyak ke sana, ke lokasi gerai utama Din Tai Fung di Jalan Xinyi saat ini[^19]. Menjelang tahun 1972, seiring munculnya minyak goreng kemasan, kebiasaan masyarakat dalam membeli minyak berubah dan bisnis toko minyak semakin menurun. Pasangan Yang Bing-yi menerima saran dari Pemilik Tang dari "Fuxing Yuan" untuk mengubah toko menjadi setengah menjual minyak dan setengah menjual xiao long bao. Belakah mereka akhirnya menutup bisnis minyak dan fokus mengelola xiao long bao serta makanan berbahan dasar tepung[^2][^19]. Perubahan yang tampak pasif ini secara tak terduga menuliskan lembaran legenda dalam industri kuliner Taiwan.
 
 ### Dari Toko Minyak Menjadi Kerajaan Xiao Long Bao: Warisan Presisi dan Inovasi
 
@@ -56,9 +56,9 @@ Namun, operasional global juga membawa tantangan. Pada Agustus 2024, Din Tai Fun
 
 ### Penutup: Kisah Taiwan dalam Sebuah Xiao Long Bao
 
-Dari toko minyak di Jalan Yongkang hingga cabang-cabang di berbagai negara dan bintang Michelin di Hong Kong, kisah Din Tai Fung bukan sekadar legenda bisnis yang sukses, melainkan juga semangat Taiwan yang terkandung dalam sebuah xiao long bao. Ia memadukan ketekunan keahlian tradisional, presisi manajemen modern, serta kepedulian hangat terhadap kemanusiaan. Meskipun menghadapi tantangan dalam proses ekspansi, Din Tai Fung tetap menggunakan filosofi manajemennya yang unik untuk menceritakan kisah Taiwan tentang kualitas, layanan, dan warisan kepada dunia.
+Dari toko minyak di Jalan Linyi hingga cabang-cabang di berbagai negara dan bintang Michelin di Hong Kong, kisah Din Tai Fung bukan sekadar legenda bisnis yang sukses, melainkan juga semangat Taiwan yang terkandung dalam sebuah xiao long bao. Ia memadukan ketekunan keahlian tradisional, presisi manajemen modern, serta kepedulian hangat terhadap kemanusiaan. Meskipun menghadapi tantangan dalam proses ekspansi, Din Tai Fung tetap menggunakan filosofi manajemennya yang unik untuk menceritakan kisah Taiwan tentang kualitas, layanan, dan warisan kepada dunia.
 
-### Referensi
+## Referensi
 
 [^1]: [Threads - Pemilik Din Tai Fung (Ketua saat ini) adalah Yang Chi-hua.](https://www.threads.com/@luleon.12/post/DZ4TFGPE1HJ/2026-%E9%BC%8E%E6%B3%B0%E8%B1%90%E7%9A%84%E8%80%81%E9%97%8B%E7%92%B0%E7%8F%BE%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%B7%E6%98%AF-%E6%A5%8A%E7%B4%80%E8%8F%AF%E5%A6%82%E6%9E%9C%E5%BE%9E%E5%93%81%E7%89%8C%E7%9A%84%E7%99%BC%E5%B1%95%E6%AD%B7%E5%8F%B2%E4%BE%86%E7%9C%8B%E6%9C%89%E5%85%A9%E4%BD%8D%E9%9D%88%E9%AD%82%E4%BA%BA%E7%89%A9%E5%89%B5%E8%BE%A6%E4%BA%BA%E7%88%B6%E8%A6%AA%E6%A5%8A%E7%A7%89%E5%BD%9D%E8%88%87%E5%A6%BB%E5%AD%90%E8%B3%B4%E7%9B%86%E5%A6%B9%E6%96%BC-1958-%E5%B9%B4%E5%89%B5%E7%AB%8B%E9%BC%8E%E6%B3%B0%E8%B1%90%E6%B2%B9%E8%A1%8C%E5%BE%8C%E4%BE%86%E5%9B%A0%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%8D%B1%E6%A9%9F%E6%96%BC-1) — Lihat informasi tambahan dalam tautan asli.
 
@@ -97,3 +97,5 @@ Dari toko minyak di Jalan Yongkang hingga cabang-cabang di berbagai negara dan b
 [^18]: [Threads - Fakta bahwa ia masih melakukan inspeksi gerai dan melayani pelanggan secara pribadi hingga saat ini sangat mengagumkan](https://www.threads.com/@marktosay/post/DYSTKejAQgN/%E6%A5%8A%E8%80%81%E9%97%8B%E7%9A%84%E7%B6%93%E7%87%9F%E5%93%B2%E5%AD%B8%E7%A2%BA%E5%AF%A6%E6%9C%89%E5%BE%88%E5%A4%9A%E5%80%BC%E5%BE%97%E5%AD%B8%E7%BF%92%E7%9A%84%E5%9C%B0%E6%96%B9%E4%BB%96%E5%88%B0%E7%8F%BE%E5%9C%A8%E9%82%84%E6%9C%83%E8%A6%AA%E8%87%AA%E5%88%B0%E9%96%80%E5%B8%82%E5%B7%A1%E5%BA%97%E6%9C%8D%E5%8B%99%E5%AE%A2%E4%BA%BA%E9%80%99%E9%BB%9E%E4%B9%9F%E5%BE%88%E4%BB%A4%E4%BA%BA%E6%AC%BD%E4%BD%A9/) — Lihat informasi tambahan dalam tautan asli.
 
 [^19]: [Situs Resmi Din Tai Fung: Tentang Din Tai Fung](https://www.dintaifung.com.tw/about.php) — Sejarah merek dan catatan peristiwa penting, mencatat transformasi sekitar tahun 1972 dan perolehan bintang Michelin untuk cabang Hong Kong.
+
+[^20]: [Basis Pengetahuan Digital Hakka Taipei – Lai Pen-mei](https://www.hkdb.org.tw/theme/theme11/Biography1754037725594/) — Biografi ini mencatat lokasi sewaan pertama dan perpindahan toko ke Jalan Xinyi.

@@ -23,16 +23,16 @@ lastHumanReview: false
 readingTime: 15
 curation: 'incubating'
 translatedFrom: 'Food/鼎泰豐.md'
-sourceCommitSha: 'e68fab6574'
-sourceContentHash: 'sha256:e692ad81cea4d58d'
-sourceBodyHash: 'sha256:81c01c6a0ffbfbea'
-translatedAt: '2027-01-01T01:56:02+08:00'
+sourceCommitSha: '9f78d14a7'
+sourceContentHash: 'sha256:2c357a1b1c9749fe'
+sourceBodyHash: 'sha256:83c395b425d14363'
+translatedAt: '2027-01-02T13:48:16+00:00'
 translatedBy: 'ollama:gemma4:26b'
 ---
 
 > **Resumen en 30 segundos:** En 1958, Yang Bing-yi fundó la tienda de aceite Din Tai Fung en Taipéi. Alrededor de 1972, debido a la aparición del aceite de cocina embotellado y la caída de las ventas de aceite, comenzaron a vender xiaolongbao, iniciando inesperadamente una leyenda. La segunda generación, Yang Chi-hua, combinó el estándar industrial de "18 pliegues y 21 gramos" con una filosofía de servicio centrada en las personas. Esto no solo permitió que la sucursal de Din Tai Fung en Hong Kong obtuviera una estrella Michelin, sino que también expandió la marca a más de 175 establecimientos en 15 países, convirtiéndose en la carta de presentación gastronómica de Taiwán. Su cultura corporativa única de "liderazgo atípico" y "gestión de la voz" la distingue en el sector de la restauración, manteniendo sus valores centrales frente a los desafíos de la globalización.
 
-En 1958, el Sr. Yang Bing-yi (楊秉彝), originario de Shanxi, abrió un establecimiento llamado "Tienda de Aceite Din Tai Fung" en la calle Yongkang de la ciudad de Taipéi, dedicado principalmente a la venta de aceite de cacahuete [^1]. Alrededor de 1972, con la llegada del aceite de cocina embotellado, los hábitos de consumo cambiaron y el negocio del aceite decayó. Siguiendo la sugerencia del Sr. Tang, dueño de "Fuxing Yuan", la pareja Yang transformó el local para vender mitad aceite y mitad xiaolongbao; más tarde, cerraron la venta de aceite para dedicarse exclusivamente a los xiaolongbao y productos de masa [^2][^19]. Este cambio, aparentemente reactivo, escribió inesperadamente una página legendaria en la industria gastronómica de Taiwán.
+En 1958, el Sr. Yang Bing-yi (楊秉彝), originario de Shanxi, abrió en un local alquilado un establecimiento llamado "Tienda de Aceite Din Tai Fung" en la calle Linyi de la ciudad de Taipéi, dedicado principalmente a la venta de aceite de cacahuete [^1][^20]. Más tarde, la pareja compró un local en la avenida Xinyi y trasladó allí la tienda de aceite, al emplazamiento actual de la sucursal original de Din Tai Fung[^19]. Alrededor de 1972, con la llegada del aceite de cocina embotellado, los hábitos de consumo cambiaron y el negocio del aceite decayó. Siguiendo la sugerencia del Sr. Tang, dueño de "Fuxing Yuan", la pareja Yang transformó el local para vender mitad aceite y mitad xiaolongbao; más tarde, cerraron la venta de aceite para dedicarse exclusivamente a los xiaolongbao y productos de masa [^2][^19]. Este cambio, aparentemente reactivo, escribió inesperadamente una página legendaria en la industria gastronómica de Taiwán.
 
 ### De tienda de aceite al reino del xiaolongbao: precisión en el legado e innovación
 
@@ -56,9 +56,9 @@ Sin embargo, la gestión global también conlleva desafíos. En agosto de 2024, 
 
 ### Conclusión: La historia taiwanesa de un xiaolongbao
 
-Desde la tienda de aceite en la calle Yongkang hasta las sucursales por todo el mundo y la estrella Michelin en Hong Kong, la historia de Din Tai Fung no es solo una leyenda comercial de éxito, sino también el espíritu de Taiwán contenido en un xiaolongbao. Fusiona la perseverancia de la artesanía tradicional, la precisión de la gestión moderna y un cálido cuidado de la humanidad. A pesar de los desafíos encontrados durante su expansión, Din Tai Fung sigue contando al mundo una historia taiwanesa sobre calidad, servicio y legado a través de su filosofía de gestión única.
+Desde la tienda de aceite en la calle Linyi hasta las sucursales por todo el mundo y la estrella Michelin en Hong Kong, la historia de Din Tai Fung no es solo una leyenda comercial de éxito, sino también el espíritu de Taiwán contenido en un xiaolongbao. Fusiona la perseverancia de la artesanía tradicional, la precisión de la gestión moderna y un cálido cuidado de la humanidad. A pesar de los desafíos encontrados durante su expansión, Din Tai Fung sigue contando al mundo una historia taiwanesa sobre calidad, servicio y legado a través de su filosofía de gestión única.
 
-### Referencias
+## Referencias
 
 [^1]: [Threads - El dueño de Din Tai Fung (actual presidente) es Yang Chi-hua.](https://www.threads.com/@luleon.12/post/DZ4TFGPE1HJ/2026-%E9%BC%8E%E6%B3%B0%E8%B1%90%E7%9A%84%E8%80%81%E9%97%8B%E7%92%B0%E7%8F%BE%E4%BB%BB%E8%91%A3%E4%BA%8B%E9%95%B7%E6%98%AF-%E6%A5%8A%E7%B4%80%E8%8F%AF%E5%A6%82%E6%9E%9C%E5%BE%9E%E5%93%81%E7%89%8C%E7%9A%84%E7%99%BC%E5%B1%95%E6%AD%B7%E5%8F%B2%E4%BE%86%E7%9C%8B%E6%9C%89%E5%85%A9%E4%BD%8D%E9%9D%88%E9%AD%82%E4%BA%BA%E7%89%A9%E5%89%B5%E8%BE%A6%E4%BA%BA%E7%88%B6%E8%A6%AA%E6%A5%8A%E7%A7%89%E5%BD%9D%E8%88%87%E5%A6%BB%E5%AD%90%E8%B3%B4%E7%9B%86%E5%A6%B9%E6%96%BC-1958-%E5%B9%B4%E5%89%B5%E7%AB%8B%E9%BC%8E%E6%B3%B0%E8%B1%90%E6%B2%B9%E8%A1%8C%E5%BE%8C%E4%BE%86%E5%9B%A0%E9%A3%9F%E7%94%A8%E6%B2%B9%E5%8D%B1%E6%A9%9F%E6%96%BC-1) — Ver información complementaria en el enlace original.
 
@@ -97,3 +97,5 @@ Desde la tienda de aceite en la calle Yongkang hasta las sucursales por todo el 
 [^18]: [Threads - Es admirable que incluso ahora visite personalmente las tiendas para supervisar y atender a los clientes](https://www.threads.com/@marktosay/post/DYSTKejAQgN/%E6%A5%8A%E8%80%81%E9%97%8B%E7%9A%84%E7%B6%93%E7%87%9F%E5%93%B2%E5%AD%B8%E7%A2%BA%E5%AF%A6%E6%9C%89%E5%BE%88%E5%A4%9A%E5%80%BC%E5%BE%97%E5%AD%B8%E7%BF%92%E7%9A%84%E5%9C%B0%E6%96%B9%E4%BB%96%E5%88%B0%E7%8F%BE%E5%9C%A8%E9%82%84%E6%9C%83%E8%A6%AA%E8%87%AA%E5%88%B0%E9%96%80%E5%B8%82%E5%B7%A1%E5%BA%97%E6%9C%8D%E5%8B%99%E5%AE%A2%E4%BA%BA%E9%80%99%E9%BB%9E%E4%B9%9F%E5%BE%88%E4%BB%A4%E4%BA%BA%E6%AC%BD%E4%BD%A9/) — Ver información complementaria en el enlace original.
 
 [^19]: [Sitio web oficial de Din Tai Fung: Acerca de Din Tai Fung](https://www.dintaifung.com.tw/about.php) — Historia de la marca y cronología, registra la transformación de alrededor de 1972 y la estrella Michelin en Hong Kong.
+
+[^20]: [Base de conocimiento digital hakka de Taipéi – Lai Pen-mei](https://www.hkdb.org.tw/theme/theme11/Biography1754037725594/) — La biografía describe el primer local alquilado y el traslado posterior a la avenida Xinyi.
