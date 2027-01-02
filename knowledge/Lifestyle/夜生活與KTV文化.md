@@ -2,10 +2,6 @@
 title: '夜生活與KTV文化'
 description: '推開包廂的門，麥克風之前，職業與年齡的差距暫時退場。包廂式 KTV 在 1990 年代興起，和深夜食堂、夜市並列台灣夜生活三大支柱，錢櫃與好樂迪競爭數十年，2019 年公平會第四度禁止兩家結合。包廂也付出過慘痛代價：1992 年神話世界 KTV 縱火案 16 人罹難，2020 年錢櫃林森店火災 6 人死亡，當時預警系統被關閉。「不夜島」的圖像背後，是龐大的夜間服務人力。'
 date: 2026-03-17
-image: '/article-images/lifestyle/ximending-cashbox-partyworld-rainy-night-2017.webp'
-imageCredit: 'eugene_o / Wikimedia Commons'
-imageLicense: 'CC BY 2.0'
-imageSource: 'https://commons.wikimedia.org/wiki/File:MRT_Ximen_Station_and_Cashbox_Partyworld_at_night_20171018.jpg'
 category: 'Lifestyle'
 tags: ['生活', '夜生活', 'KTV', '深夜食堂', '台灣']
 subcategory: '休閒與娛樂'
@@ -13,10 +9,13 @@ author: 'Taiwan.md Contributors'
 featured: false
 lastVerified: 2026-09-19
 lastHumanReview: false
+image: '/article-images/lifestyle/ximending-cashbox-partyworld-rainy-night-2017.webp'
+imageCredit: 'eugene_o / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:MRT_Ximen_Station_and_Cashbox_Partyworld_at_night_20171018.jpg'
 curation: incubating
 curationReason: unverified
 ---
-
 # 夜生活與KTV文化
 
 > **30 秒概覽：** 台灣夜生活以 KTV 包廂、深夜食堂、夜市三大支柱構成，24 小時不間斷的便利服務支撐起「不夜島」的節奏。KTV 包廂文化在 1990 年代普及後發展為全民聚會形式；2020 年台北錢櫃林森店火災造成 6 人罹難，促使主管機關對全台 KTV 展開稽查。
@@ -44,7 +43,7 @@ KTV（卡拉 OK TV）是台灣夜生活的核心。包廂式 KTV 在 1990 年代
 ![夜間熄燈的錢櫃林森店門口拉起黃色封鎖線，一輛計程車從前方駛過](/article-images/lifestyle/cashbox-linsen-after-fire-2020.webp)
 _2020 年 4 月火災後暫停營業的錢櫃林森店，經裁切。Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83%E6%9E%97%E6%A3%AE%E5%BA%97%5F%E7%81%AB%E7%81%BD%E5%BE%8C%E7%9A%84%E7%8F%BE%E6%B3%81.jpg), CC BY-SA 4.0_
 
-**2021 年 COVID-19 三級警戒**期間（5-7 月），政府明令禁止 KTV、酒吧、夜店等場所營業，台灣 KTV 產業史上首度面臨長達數週的強制停業。許多業者資金鏈緊張，部分中小型 KTV 在疫情後未再開業。疫情加速了 KTV 市場集中化——大型連鎖品牌靠線上預訂系統和精緻包廂撐過低谷，存活率明顯高於獨立店家。
+**2021 年 COVID-19 三級警戒**期間（5-7 月），政府明令禁止 KTV、酒吧、夜店等場所營業，KTV 從 5 月中旬歇業，連鎖門市到 10 月 5 日起才陸續恢復營業，停了四個多月。[^7]許多業者資金鏈緊張，部分中小型 KTV 在疫情後未再開業。疫情加速了 KTV 市場集中化——大型連鎖品牌靠線上預訂系統和精緻包廂撐過低谷，存活率明顯高於獨立店家。
 
 ## 深夜食堂：台式居酒屋文化
 
@@ -102,6 +101,8 @@ _台北寧夏夜市，攝於 2025 年 5 月。Photo: [迷惘的人生 / Wikimedi
 [^5]: [台北林森錢櫃大火 — 維基百科](https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%9E%97%E6%A3%AE%E9%8C%A2%E6%AB%83%E5%A4%A7%E7%81%AB) — 2020 年 4 月 26 日錢櫃林森店火災：6 人死亡、72 人受傷，電池充電起火、預警系統被關閉，隔日聯合稽查四家分店停業整頓。
 
 [^6]: [台灣夜市 — 維基百科](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%A4%9C%E5%B8%82) — 台灣主要夜市分布、文化特色與代表夜市介紹，含寧夏、逢甲、六合等。
+
+[^7]: [KTV 10 月 5 日起陸續恢復營業 — 中央社](https://www.cna.com.tw/news/firstnews/202110040262.aspx) — 包含 KTV 在內的八大行業自 5 月中旬歇業，10 月 5 日起各門市陸續開店。
 
 ## 延伸閱讀
 
