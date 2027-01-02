@@ -2,6 +2,134 @@
   "_about": "公開更正紀錄的唯一資料源（SSOT），/corrections 頁由這份檔產生。一條更正一筆，新的放最前面。date＝修正上線的日期；reportedDate＝外界第一次公開指出的日期。reporter 只放公開署名或公開帳號，查不到就寫「讀者」，不放私訊、不放 email。commits 寫修正 commit 的前十碼。流程見 docs/pipelines/CORRECTION-PIPELINE.md。",
   "entries": [
     {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "夜市文化",
+        "href": "/food/夜市文化"
+      },
+      "wrong": "士林地下美食街寫 1983 年啟用、豪大大雞排寫 1988 年在士林開始、2022 年蚵仔產量寫減少 30%、「每 3.8 萬人一個夜市」讀起來像全台數字，另有一家查無資料的攤商故事。",
+      "fixed": "改為 2011 年；1992 年台中起家、1999 年到士林；約少 7%；註明是台南；查無資料的段落拿掉，雞蛋數量、武聖夜市營業日與錯字一併改。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3095",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3095"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "台灣機車文化",
+        "href": "/lifestyle/台灣機車文化"
+      },
+      "wrong": "寫機車密度世界第一、1961 年在新竹湖口組裝出第一輛本土機車、越南每千人約 565 輛、電動機車佔比仍在成長。",
+      "fixed": "改為名列世界前茅；改寫成 1961 年三陽改組、隔年和本田合作；越南約 770 輛；2025 年電動機車掛牌比前一年少 37.62%。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3095",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3095"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "夜生活與KTV文化",
+        "href": "/lifestyle/夜生活與KTV文化"
+      },
+      "wrong": "寫 2021 年 KTV 停業數週。",
+      "fixed": "改為 5 月中旬歇業，10 月 5 日起才陸續恢復營業。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3095",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3095"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "台灣醬料與調味",
+        "href": "/food/台灣醬料與調味"
+      },
+      "wrong": "黑豆醬油的段落接著舉金蘭等品牌，讀起來像它們都是黑豆醬油。",
+      "fixed": "補充現在多數家庭用的是黃豆加小麥的豆麥醬油，金蘭用黃豆。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3095",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3095"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "台灣海鮮文化",
+        "href": "/food/台灣海鮮文化"
+      },
+      "wrong": "寫魚市拍賣由漁民比手勢競標。",
+      "fixed": "改為「糶手」喊價、買家出價。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3095",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3095"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "台灣宗教與寺廟文化",
+        "href": "/culture/台灣宗教與寺廟文化"
+      },
+      "wrong": "把整體自由度的亞洲第二寫成宗教自由排名；一貫道查禁寫 1953 年、解禁寫在解嚴之後；台南寫成廟宇密度最高；馬偕抵淡水寫 3 月 7 日；引了一句找不到出處的評審評語與一個來源裡沒有的 PM2.5 數字。",
+      "fixed": "改為宗教自由單項滿分；1951 年起取締、1987 年 1 月解禁；台南是寺廟數量最多（1,613 座）；3 月 9 日；引語與 PM2.5 數字拿掉，馬偕醫院與四大山頭的歸類一併改。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3097",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3097"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "黑冠麻鷺",
+        "href": "/nature/黑冠麻鷺"
+      },
+      "wrong": "把本文的解讀寫成袁孝維研究的答案、巢樹寫成 5 公尺高、中興大學寫不使用殺蟲劑、《人文講堂》寫成公視、慢行立牌寫成已發起的運動。",
+      "fixed": "改成本文的解讀並寫明研究的假設；巢樹平均 15.16 公尺；照來源改寫；大愛電視；立牌是學生的提議。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3097",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3097"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
+      "date": "2027-01-02",
+      "reportedDate": "2027-01-02",
+      "article": {
+        "title": "夜生活與KTV文化（韓文版）",
+        "href": "/ko/lifestyle/nightlife-and-ktv-culture"
+      },
+      "wrong": "「台式」譯成泰國式、錢櫃譯成現金庫、宮保雞丁譯成炸雞，新台幣寫成中國貨幣單位，部分地名與店名譯法錯。",
+      "fixed": "照讀者建議的譯法改回。",
+      "reporter": {
+        "name": "mendysmile",
+        "via": "GitHub issue #3096",
+        "url": "https://github.com/frank890417/taiwan-md/issues/3096"
+      },
+      "commits": ["7bf56e9035"]
+    },
+    {
       "date": "2027-01-01",
       "reportedDate": "2027-01-01",
       "article": {
