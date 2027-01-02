@@ -2,6 +2,10 @@
 title: '밤문화와 KTV 문화'
 description: "룸의 문을 열고 마이크를 잡는 순간, 직업과 연령의 격차는 잠시 사라진다. 룸 형태의 KTV는 1990년대에 부흥하며 심야 식당, 야시장과 함께 대만 밤문화의 3대 지주로 자리 잡았다. Cashbox(錢櫃)와 Holiday KTV(好樂迪)는 수십 년간 경쟁해 왔으며, 공정거래위원회는 2019년 두 기업의 결합을 네 번째로 금지했다. 룸 문화가 치른 대가는 참혹하기도 했다. 1992년 신화세계(神話世界) KTV 방화 사건으로 16명이 사망했고, 2020년 Cashbox 린선점 화재 당시에는 경보 시스템이 꺼져 있어 6명이 사망했다. '불야성'의 이미지 뒤에는 거대한 야간 서비스 인력이 존재한다."
 date: 2026-03-17
+image: '/article-images/lifestyle/ximending-cashbox-partyworld-rainy-night-2017.webp'
+imageCredit: 'eugene_o / Wikimedia Commons'
+imageLicense: 'CC BY 2.0'
+imageSource: 'https://commons.wikimedia.org/wiki/File:MRT_Ximen_Station_and_Cashbox_Partyworld_at_night_20171018.jpg'
 category: 'Lifestyle'
 tags: ['생활', '밤문화', 'KTV', '심야 식당', '대만']
 subcategory: '休閒與娛樂'
@@ -12,8 +16,8 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: '7bf56e9035'
-sourceContentHash: 'sha256:26977db4221e1d58'
+sourceCommitSha: '52e3326f8b'
+sourceContentHash: 'sha256:38fc2d908f2c896b'
 sourceBodyHash: 'sha256:679a4973ac89422b'
 translatedAt: '2026-12-09T02:20:22.106903+00:00'
 ---
@@ -41,6 +45,9 @@ Cashbox(錢櫃)와 Holiday KTV(好樂迪)는 타이완 KTV의 두 거두이며, 
 두 거대 기업은 여러 차례 합병을 시도했다. **2019년 8월, 공정거래위원회는 네 번째로 Cashbox와 Holiday KTV의 결합을 금지**했는데, 그 이유는 두 회사가 본래 서로 가장 큰 경쟁 상대였으며, 결합할 경우 시장 점유율이 45%에 달해 경쟁 제한이 전체 경제적 이익보다 불리하다고 판단했기 때문이다. Cashbox가 행정 소송을 제기했고, 2020년 11월 타이베이 고등행정법원은 Cashbox의 패소를 판결했다.[^4] 타이완 KTV 시장은 오늘날까지 단일 그룹이 독점하는 것이 아니라 두 강자가 공존하고 있다.
 
 2020년 4월 26일, 타이베이 린선북로에 위치한 Cashbox 린선점에서 화재가 발생하여 6명이 사망하고 수십 명이 부상했다. 발화 원인은 창고에서 충전 중이던 배터리였으며, 당시 화재 경보 시스템은 꺼져 있었다. 사고 다음 날 타이베이 시정부는 Cashbox의 다른 지점들을 합동 점검했고, 네 곳의 지점이 소방 설비 미달로 영업 정지 명령을 받았으며, Cashbox는 전국 매장의 일주일간 임시 휴업에 들어갔다.[^5]
+
+![불이 꺼진 Cashbox 린선점 입구에 노란 출입 통제선이 쳐져 있고, 택시 한 대가 앞을 지나간다](/article-images/lifestyle/cashbox-linsen-after-fire-2020.webp)
+_2020년 4월 화재 이후 영업을 중단한 Cashbox 린선점, 잘라낸 사진. Photo: [Cjackh / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:%E9%8C%A2%E6%AB%83%E6%9E%97%E6%A3%AE%E5%BA%97%5F%E7%81%AB%E7%81%BD%E5%BE%8C%E7%9A%84%E7%8F%BE%E6%B3%81.jpg), CC BY-SA 4.0_
 
 **2021년 코로나19 3단계 경계 기간**(5~7월) 동안 정부는 KTV, 바, 유흥업소 등의 영업을 명시적으로 금지했으며, KTV는 5월 중순부터 문을 닫아 대형 체인점이 10월 5일부터 순차적으로 영업을 재개하기까지 4개월 넘게 쉬었다.[^7] 많은 업주들이 자금줄에 어려움을 겪었고, 일부 중소형 KTV는 팬데믹 이후 재개하지 못했다. 팬데믹은 KTV 시장의 집중화를 가속화시켰는데, 대형 체인점들은 온라인 예약 시스템과 세련된 룸으로 침체를 견뎌내며 독립 가게보다 생존율이 높았다.
 
@@ -72,6 +79,9 @@ Cashbox(錢櫃)와 Holiday KTV(好樂迪)는 타이완 KTV의 두 거두이며, 
 
 야시장은 타이완에서 가장 소박한(草根的) 밤 문화 형태이다. 스린 야시장, 닝샤 야시장, 펑자 야시장, 류허 야시장은 각기 독특한 성격과 대표적인 먹거리를 가지고 있다. 삼대가 함께하는 가족, 연인, 친구 그룹은 야시장에서 각자의 즐거움을 찾으며, 야시장은 타이완 전 세대가 공유하는 사교 장소가 되었다.
 
+![밤에 붉게 빛나는 닝샤 야시장 네온 간판과 그 아래 줄지어 선 노점 수레](/article-images/lifestyle/ningxia-night-market-taipei-2025.webp)
+_타이베이 닝샤 야시장, 2025년 5월 촬영. Photo: [迷惘的人生 / Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Ningxia%5FNight%5FMarket%5F20250520.jpg), CC BY-SA 2.0_
+
 야시장의 영업 시간은 보통 저녁부터 심야까지로, 타이완 사람들의 생활 리듬과 잘 맞는다. 각종 소규모 게임, 상품 노점, 길거리 예술가 공연 덕분에 야시장은 먹거리, 쇼핑, 오락 기능을 겸비한다. 외국인 관광객에게 야시장은 타이완 서민 음식 문화를 가장 직접적으로 접할 수 있는 입구이며, 거의 모든 타이완 여행 가이드에 실려 있다.
 
 각 지역 야시장의 형태는 차이가 있다. 타이베이의 닝샤 야시장은 전통적인 타이완식 길거리 음식이 유명하고, 타이중 펑자 야시장은 창의적인 간식과 인기 노점으로 알려져 있으며, 가오슝 류허 야시장은 관광객 중심이다. 이들은 각기 고정된 현지 고객층과 외국인 방문객 비율을 가지고 있어 타이완 서민 음식 문화의 다채로운 단면을 구성한다.[^6]
@@ -96,7 +106,7 @@ Cashbox(錢櫃)와 Holiday KTV(好樂迪)는 타이완 KTV의 두 거두이며, 
 
 [^5]: [타이베이 린선 Cashbox 대화재 — 위키피디아](https://zh.wikipedia.org/wiki/%E5%8F%B0%E5%8C%97%E6%9E%97%E6%A3%AE%E9%8C%A2%E6%AB%83%E5%A4%A7%E7%81%AB) — 2020년 4월 26일 Cashbox 린선점 화재: 6명 사망, 72명 부상. 배터리 충전으로 발화, 경보 시스템이 꺼져 있었으며, 다음 날 합동 점검에서 네 지점이 영업 정지 명령을 받았다.
 
-[^6]: [타이완 야시장 — 위키피디아](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%A4%9C%E5%B8%82) — 타이완 주요 야시장 분포, 문화적 특징 및 대표 야시장에 대한 소개(닝샤, 펑자, 리허 포함).
+[^6]: [타이완 야시장 — 위키피디아](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%A4%9C%E5%B8%82) — 타이완 주요 야시장 분포, 문화적 특징 및 대표 야시장에 대한 소개(닝샤, 펑자, 류허 포함).
 
 [^7]: [KTV 10월 5일부터 순차 영업 재개 — 중앙사](https://www.cna.com.tw/news/firstnews/202110040262.aspx) — KTV 등 8대 업종이 5월 중순부터 휴업했고 10월 5일부터 매장이 차례로 문을 열었다.
 
