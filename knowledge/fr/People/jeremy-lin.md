@@ -117,7 +117,7 @@ La carrière de Jeremy Lin n'a jamais correspondu aux attentes de quiconque — 
 - [Guo Lingling](/fr/people/kuo-hsing-chun-olympic-weightlifting-champion) — Athlète taïwanaise de la même génération, médaillée olympique à trois reprises et onze fois recordman du monde en haltérophilie
 - [Tai Tzu-ying](/fr/people/tai-tzu-ying) — Autre athlète taïwanaise sur la scène mondiale, reine mondiale du badminton
 - [Jay Chou](/fr/people/jay-chou) — Figure musicale taïwanaise qui a rendu hommage à Jeremy Lin lors de sa cérémonie de retraite
-- [Relations Taïwan–États-Unis](/society/台灣與美國關係) — En tant qu'Américain d'origine taïwanaise, Jeremy Lin incarne la trajectoire de la génération taïwanaise partie étudier aux États-Unis après 1965
+- Relations Taïwan–États-Unis — En tant qu'Américain d'origine taïwanaise, Jeremy Lin incarne la trajectoire de la génération taïwanaise partie étudier aux États-Unis après 1965
 - [Li Yang](/fr/people/lee-yang-badminton) — Un autre parcours d'athlète taïwanais, de la médaille d'or olympique au poste de premier ministre des Sports
 
 ## Références

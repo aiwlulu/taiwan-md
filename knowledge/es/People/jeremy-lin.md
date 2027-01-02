@@ -117,7 +117,7 @@ La carrera de Lin nunca cumplió las expectativas de nadie — incluidas las suy
 - [Guo Lingling](/es/people/kuo-hsing-chun-olympic-weightlifting-champion) — Atleta taiwanesa de la misma generación, tres veces medallista olímpica y once veces plusmarquista mundial en halterofilia
 - [Tai Tzu-ying](/es/people/tai-tzu-ying) — Atleta taiwanesa que también alcanzó el escenario mundial, reina del bádminton
 - [Jay Chou](/es/people/jay-chou) — Representante musical taiwés que apareció en la ceremonia de retiro de Lin para rendirle homenaje
-- [Relaciones Taiwán-Estados Unidos](/society/台灣與美國關係) — Como taiwanés-estadounidense, Lin representa la trayectoria de la generación de estudiantes taiwaneses que emigraron a Estados Unidos después de 1965
+- Relaciones Taiwán-Estados Unidos — Como taiwanés-estadounidense, Lin representa la trayectoria de la generación de estudiantes taiwaneses que emigraron a Estados Unidos después de 1965
 - [Lee Yang](/es/people/lee-yang-badminton) — Otra trayectoria de carrera deportiva taiwanesa: de oro olímpico a primer ministro del Ministerio de Deportes
 
 ## Referencias
