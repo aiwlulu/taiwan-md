@@ -12,9 +12,9 @@ lastHumanReview: false
 curation: 'incubating'
 curationReason: 'unverified'
 translatedFrom: 'Lifestyle/夜生活與KTV文化.md'
-sourceCommitSha: '3b1a0da451'
-sourceContentHash: 'sha256:b34cbc0681b4b3a1'
-sourceBodyHash: 'sha256:4439d8751309731f'
+sourceCommitSha: '7bf56e9035'
+sourceContentHash: 'sha256:26977db4221e1d58'
+sourceBodyHash: 'sha256:679a4973ac89422b'
 translatedAt: '2026-12-09T02:20:22.106903+00:00'
 ---
 
