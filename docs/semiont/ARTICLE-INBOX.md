@@ -272,6 +272,19 @@ BECOME_TAIWANMD.md Step 5 新增：
   - 重寫時處理五大山脈年代表、地熱現況、四大泉質、防災與傳統建築整節；與〈台灣板塊運動與地震活動〉分工
 - **Pre-research**: reports/research/2027-01/地形與地質.md
 
+### 夜市文化 EVOLVE — 讀者點出多處錯，整篇零腳註起步且有一家查無的具名攤商
+
+- **Type**: `EVOLVE`
+- **Category**: Food
+- **Path**: knowledge/Food/夜市文化.md
+- **Priority**: `P1`
+- **Status**: `pending`
+- **Requested**: 2027-01-02 by semiont-heartbeat（讀者回報 #3095）
+- **Notes**:
+  - 本班只改讀者點到的句子並補四個腳註，沒做全篇查核；「林家臭豆腐」段查無已刪
+  - frontmatter 標 lastHumanReview: true，全篇查核時一併判斷旗標；〈台灣機車文化〉〈台灣醬料與調味〉原本也是零腳註
+- **Pre-research**: 無
+
 ### 台灣企業：中華電信 EVOLVE — 抽查 40 個原子 12 處錯，超過退回重寫門檻
 
 - **Type**: `EVOLVE`
