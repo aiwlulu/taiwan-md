@@ -16,6 +16,7 @@ imageSource: 'https://commons.wikimedia.org/wiki/File:MRT_Ximen_Station_and_Cash
 curation: incubating
 curationReason: unverified
 ---
+
 # 夜生活與KTV文化
 
 > **30 秒概覽：** 台灣夜生活以 KTV 包廂、深夜食堂、夜市三大支柱構成，24 小時不間斷的便利服務支撐起「不夜島」的節奏。KTV 包廂文化在 1990 年代普及後發展為全民聚會形式；2020 年台北錢櫃林森店火災造成 6 人罹難，促使主管機關對全台 KTV 展開稽查。
@@ -102,7 +103,7 @@ _台北寧夏夜市，攝於 2025 年 5 月。Photo: [迷惘的人生 / Wikimedi
 
 [^6]: [台灣夜市 — 維基百科](https://zh.wikipedia.org/wiki/%E5%8F%B0%E7%81%A3%E5%A4%9C%E5%B8%82) — 台灣主要夜市分布、文化特色與代表夜市介紹，含寧夏、逢甲、六合等。
 
-[^7]: [KTV 10 月 5 日起陸續恢復營業 — 中央社](https://www.cna.com.tw/news/firstnews/202110040262.aspx) — 包含 KTV 在內的八大行業自 5 月中旬歇業，10 月 5 日起各門市陸續開店。
+[^7]: [錢櫃、好樂迪迎解封 全台門市10/5起陸續營業 — 中央社](https://www.cna.com.tw/news/firstnews/202110040262.aspx) — 包含 KTV 在內的八大行業自 5 月中旬歇業，10 月 5 日起各門市陸續開店。
 
 ## 延伸閱讀
 
